@@ -1,4 +1,4 @@
-# COOL Parallel Front-End
+# COOL Parallel Lexer X Parser
 
 **Lexer por bloques y parser paralelo por clases para COOL, en C++17.**
 
